@@ -65,3 +65,5 @@ rapidgzip-rust/
 rapidgzip/
 src/gzfast_cli
 bin_gzfast
+benchmarks/bench_fastq_x86_64
+benchmarks/generate_corpus_x86_64
